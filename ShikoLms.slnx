@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/Shiko.Assessment.Api/Shiko.Assessment.Api.csproj" />
+    <Project Path="backend/Shiko.Identity.Api/Shiko.Identity.Api.csproj" />
+    <Project Path="backend/Shiko.Learning.Api/Shiko.Learning.Api.csproj" />
+    <Project Path="backend/Shiko.Notification.Api/Shiko.Notification.Api.csproj" />
+  </Folder>
+</Solution>
